@@ -1,0 +1,6 @@
+{
+  "name": "AI Opportunity Hub",
+  "description": "An enterprise platform to discover, evaluate, and prioritize AI use cases across company departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
